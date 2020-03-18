@@ -2,7 +2,7 @@ Equipe IOTIAQUARIUM
 
 ---
 
-Eric Harkat
-Olivier Durand
-Raphael Betti
-Dieunelson Dorcelus
+- Eric Harkat
+- Olivier Durand
+- Raphael Betti
+- Dieunelson Dorcelus
