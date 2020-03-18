@@ -1,3 +1,8 @@
-Document rédigé par l'équipe IOTIAQUARIUM au complet.
+Equipe IOTIAQUARIUM
 
-Version Word : https://github.com/mapfra/LPIOTIA_2019_IOTIAquarium/raw/master/documents/CDC%20IOTIAQUARIUM.docx
+---
+
+Eric Harkat
+Olivier Durand
+Raphael Betti
+Dieunelson Dorcelus
